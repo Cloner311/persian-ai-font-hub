@@ -62,7 +62,7 @@
 ساخته شده با ❤️ توسط **علیرضا زمانی**
 
 - **تلگرام:** [@cloner_dev](https://t.me/cloner_dev)
-- **گیت‌هاب:** [Alireza Zamani](https://github.com/yourusername)
+- **گیت‌هاب:** [Alireza Zamani](https://github.com/Cloner311)
 
 ---
 
