@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Persian AI Font Hub",
+  "version": "3.0",
+  "description": "مدیریت فونت فارسی سرویس‌های هوش مصنوعی",
+  "permissions": ["storage", "tabs"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon128.png"
+  },
+  "icons": {
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://gemini.google.com/*",
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*",
+        "https://grok.x.ai/*",
+        "https://chat.deepseek.com/*",
+        "https://claude.ai/*",
+        "https://poe.com/*",
+        "https://copilot.microsoft.com/*"
+      ],
+      "css": ["style.css"],
+      "js": ["content.js"]
+    }
+  ]
+}

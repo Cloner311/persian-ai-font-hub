@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap');
+
+/* فقط اگر کلاس فعال بود، فونت اعمال شود */
+body.fa-font-enabled *:not(.material-icons):not(.fa):not([class*="icon"]) {
+    font-family: 'Vazirmatn', sans-serif !important;
+}
+
+body.fa-font-enabled p, 
+body.fa-font-enabled div, 
+body.fa-font-enabled li, 
+body.fa-font-enabled span {
+    line-height: 1.8 !important;
+}
+
+body.fa-font-enabled .markdown-renderer, 
+body.fa-font-enabled .prose {
+    direction: rtl;
+    text-align: right;
+}

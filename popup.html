@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            width: 260px;
+            font-family: 'Tahoma', sans-serif;
+            background: #f9f9f9;
+            padding: 15px;
+            margin: 0;
+        }
+
+        /* استایل هدر و سوییچ */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
+        }
+        h3 { margin: 0; font-size: 14px; color: #333; }
+
+        /* استایل سوییچ */
+        .switch { position: relative; display: inline-block; width: 40px; height: 20px; }
+        .switch input { opacity: 0; width: 0; height: 0; }
+        .slider { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #ccc; transition: .4s; border-radius: 34px; }
+        .slider:before { position: absolute; content: ""; height: 16px; width: 16px; left: 2px; bottom: 2px; background-color: white; transition: .4s; border-radius: 50%; }
+        input:checked + .slider { background-color: #2196F3; }
+        input:checked + .slider:before { transform: translateX(20px); }
+
+        /* دکمه‌های سایت‌ها */
+        .links-container { display: flex; flex-direction: column; gap: 8px; }
+        .ai-btn { display: block; padding: 10px; text-align: center; text-decoration: none; color: white; border-radius: 8px; font-size: 13px; transition: 0.2s; }
+        .ai-btn:hover { opacity: 0.9; transform: scale(1.01); }
+
+        .gemini { background-color: #4285F4; }
+        .chatgpt { background-color: #10a37f; }
+        .claude { background-color: #d97757; }
+        .deepseek { background-color: #4d6bfe; }
+        .grok { background-color: #000000; }
+
+        /* استایل فوتر (ساخته شده توسط...) */
+        .footer {
+            margin-top: 15px;
+            padding-top: 10px;
+            border-top: 1px solid #e0e0e0;
+            text-align: center;
+            font-size: 11px;
+            color: #777;
+        }
+        .footer a {
+            color: #0088cc; /* رنگ آبی تلگرام */
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h3>فونت فارسی</h3>
+    <label class="switch">
+        <input type="checkbox" id="fontToggle">
+        <span class="slider"></span>
+    </label>
+</div>
+
+<div class="links-container">
+    <a href="https://gemini.google.com" target="_blank" class="ai-btn gemini">جمینای (Gemini)</a>
+    <a href="https://chatgpt.com" target="_blank" class="ai-btn chatgpt">چت جی‌پی‌تی (ChatGPT)</a>
+    <a href="https://claude.ai" target="_blank" class="ai-btn claude">کلود (Claude)</a>
+    <a href="https://chat.deepseek.com" target="_blank" class="ai-btn deepseek">دیپ‌سیک (DeepSeek)</a>
+    <a href="https://grok.x.ai" target="_blank" class="ai-btn grok">گروک (Grok)</a>
+</div>
+
+<div class="footer">
+    ساخته شده توسط
+    <a href="https://t.me/cloner_dev" target="_blank">Alireza Zamani</a>
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>
